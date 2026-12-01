@@ -63,6 +63,7 @@
   .yr { color: #555; }
 
   /* Coursework */
+  .course a.desc { display: block; font-size: 0.9em; margin-top: 2px; }
   .filters { font-size: 14px; margin: 0 0 14px; color: #444; }
   .filters button {
     font: inherit; background: none; border: none; padding: 0; margin-right: 8px;
@@ -225,8 +226,8 @@
   <!-- EDIT: Coursework. Each course is one <div class="course"> ... </div> block.
        data-level: phd | grad | ug   (drives the badge filter)
        data-tags: space-separated keywords (drives the tag filter; use the same words as the visible tags)
-       Titles link to the course's subject page in the Penn Catalog (catalog.upenn.edu/courses/<subject>/).
-       Descriptions are short summaries of the catalog entries; the link has the official text. -->
+       Title and "Description" link open the Penn Catalog scrolled to that specific course
+       (catalog.upenn.edu/courses/<subject>/#:~:text=<number>-,<Exact Catalog Title>). No descriptions are written here. -->
   <h2 id="coursework">Coursework</h2>
 
   <p class="filters" id="course-filters">
@@ -240,167 +241,96 @@
   <h3>Ph.D. and Graduate Coursework</h3>
 
   <div class="course" data-level="phd" data-tags="economic-theory microeconomics">
-    <a class="title" href="https://catalog.upenn.edu/courses/econ/">Microeconomic Theory <span class="code">(ECON 6100)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/econ/#:~:text=6100-,Microeconomic%20Theory">Microeconomic Theory <span class="code">(ECON 6100)</span></a>
     <span class="lvl phd">Ph.D.</span> <span class="yr">&middot; In progress</span>
     <span class="tags"><span class="tag">economic-theory</span><span class="tag">microeconomics</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        A graduate, theory-first treatment of the core of microeconomics: consumer choice, the behavior of the firm,
-        and partial and general equilibrium, at a higher level of rigor than intermediate microeconomics (ECON 2100).
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/econ/#:~:text=6100-,Microeconomic%20Theory" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="grad" data-tags="dynamical-systems control-theory linear-algebra">
-    <a class="title" href="https://catalog.upenn.edu/courses/ese/">Linear Systems Theory <span class="code">(ESE 5000)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/ese/#:~:text=5000-,Linear%20Systems%20Theory">Linear Systems Theory <span class="code">(ESE 5000)</span></a>
     <span class="lvl grad">Graduate</span> <span class="yr">&middot; In progress</span>
     <span class="tags"><span class="tag">dynamical-systems</span><span class="tag">control-theory</span><span class="tag">linear-algebra</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        State-space theory of continuous- and discrete-time linear systems with many inputs and outputs: solving state
-        equations and transition matrices, Laplace and z-transform methods, Floquet decomposition, and stability, followed
-        by controllability, observability, and realization.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/ese/#:~:text=5000-,Linear%20Systems%20Theory" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="grad" data-tags="machine-learning networks">
-    <a class="title" href="https://catalog.upenn.edu/courses/ese/">Graph Neural Networks <span class="code">(ESE 5140)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/ese/#:~:text=5140-,Graph%20Neural%20Networks">Graph Neural Networks <span class="code">(ESE 5140)</span></a>
     <span class="lvl grad">Graduate</span> <span class="yr">&middot; In progress</span>
     <span class="tags"><span class="tag">machine-learning</span><span class="tag">networks</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        Graph neural networks as the extension of convolutional neural networks to data defined on graphs, with an
-        emphasis on learning from large, high-dimensional network data where fully connected architectures do not scale.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/ese/#:~:text=5140-,Graph%20Neural%20Networks" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="grad" data-tags="mathematics linear-algebra proof-based">
-    <a class="title" href="https://catalog.upenn.edu/courses/math/">Advanced Linear Algebra <span class="code">(MATH 5140)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/math/#:~:text=5140-,Advanced%20Linear%20Algebra">Advanced Linear Algebra <span class="code">(MATH 5140)</span></a>
     <span class="lvl grad">Graduate</span>
     <span class="tags"><span class="tag">mathematics</span><span class="tag">linear-algebra</span><span class="tag">proof-based</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        Proof-based linear algebra: vector spaces, bases, and quotient spaces; linear maps and matrices; determinants and
-        dual spaces; canonical forms; Euclidean, unitary, and symplectic inner-product spaces with their orthogonal and
-        unitary operators; tensor products and exterior algebra.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/math/#:~:text=5140-,Advanced%20Linear%20Algebra" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="grad" data-tags="data-science distributed-computing machine-learning">
-    <a class="title" href="https://catalog.upenn.edu/courses/cis/">Big Data Analytics <span class="code">(CIS 5450)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/cis/#:~:text=5450-,Big%20Data%20Analytics">Big Data Analytics <span class="code">(CIS 5450)</span></a>
     <span class="lvl grad">Graduate</span>
     <span class="tags"><span class="tag">data-science</span><span class="tag">distributed-computing</span><span class="tag">machine-learning</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        Scaling data analysis to datasets spread across many machines: acquiring, cleaning, and structuring data;
-        programming models for scalable computation and how to express algorithms in them; standard analytics toolkits;
-        and distributed methods for filtering, graph analysis, clustering, and classification.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/cis/#:~:text=5450-,Big%20Data%20Analytics" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="grad" data-tags="artificial-intelligence machine-learning python">
-    <a class="title" href="https://catalog.upenn.edu/courses/cis/">Artificial Intelligence <span class="code">(CIS 5210)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/cis/#:~:text=5210-,Artificial%20Intelligence">Artificial Intelligence <span class="code">(CIS 5210)</span></a>
     <span class="lvl grad">Graduate</span>
     <span class="tags"><span class="tag">artificial-intelligence</span><span class="tag">machine-learning</span><span class="tag">python</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        Algorithms for resource-limited, knowledge-based agents that perceive and act in their environment: search,
-        machine learning, probabilistic reasoning, natural language processing, knowledge representation, and logic,
-        with programming assignments in Python.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/cis/#:~:text=5210-,Artificial%20Intelligence" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="grad" data-tags="pricing industrial-organization behavioral-economics">
-    <a class="title" href="https://catalog.upenn.edu/courses/mktg/">Pricing Policy <span class="code">(MKTG 7540, Wharton)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/mktg/#:~:text=7540-,Pricing%20Policy">Pricing Policy <span class="code">(MKTG 7540, Wharton)</span></a>
     <span class="lvl grad">Graduate</span>
     <span class="tags"><span class="tag">pricing</span><span class="tag">industrial-organization</span><span class="tag">behavioral-economics</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        A structured overview of how prices are set: the economic, marketing, and behavioral considerations behind
-        pricing decisions, how alternative pricing options are built, and analytical tools and newer methods for
-        solving pricing problems.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/mktg/#:~:text=7540-,Pricing%20Policy" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <h3>Undergraduate Coursework</h3>
 
   <div class="course" data-level="ug" data-tags="mathematics real-analysis proof-based">
-    <a class="title" href="https://catalog.upenn.edu/courses/math/">Real Analysis <span class="code">(MATH 3600)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/math/#:~:text=3600-,Real%20Analysis">Real Analysis <span class="code">(MATH 3600)</span></a>
     <span class="lvl ug">Undergraduate</span> <span class="yr">&middot; In progress</span>
     <span class="tags"><span class="tag">mathematics</span><span class="tag">real-analysis</span><span class="tag">proof-based</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        Rigorous foundations of differential and integral calculus: the real number system, elementary topology,
-        continuity and differentiability, uniform convergence, and the inverse and implicit function theorems.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/math/#:~:text=3600-,Real%20Analysis" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="ug" data-tags="probability statistics">
-    <a class="title" href="https://catalog.upenn.edu/courses/stat/">Probability <span class="code">(STAT 4300)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/stat/#:~:text=4300-,Probability">Probability <span class="code">(STAT 4300)</span></a>
     <span class="lvl ug">Undergraduate</span>
     <span class="tags"><span class="tag">probability</span><span class="tag">statistics</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        Probability on discrete and continuous sample spaces: random variables and their distributions, independence,
-        expectations and generating functions, and Markov chains with recurrence theory.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/stat/#:~:text=4300-,Probability" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="ug" data-tags="statistics regression inference">
-    <a class="title" href="https://catalog.upenn.edu/courses/stat/">Statistical Inference <span class="code">(STAT 4310)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/stat/#:~:text=4310-,Statistical%20Inference">Statistical Inference <span class="code">(STAT 4310)</span></a>
     <span class="lvl ug">Undergraduate</span>
     <span class="tags"><span class="tag">statistics</span><span class="tag">regression</span><span class="tag">inference</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        Methods of statistical inference: graphical summaries; one- and two-sample confidence intervals and tests; one-
-        and two-way ANOVA; simple, multiple, and nonlinear regression with variable selection; logistic regression;
-        categorical data analysis and goodness-of-fit tests.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/stat/#:~:text=4310-,Statistical%20Inference" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="ug" data-tags="statistics programming R">
-    <a class="title" href="https://catalog.upenn.edu/courses/stat/">Statistical Computing with R <span class="code">(STAT 4050)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/stat/#:~:text=4050-,Statistical%20Computing%20with%20R">Statistical Computing with R <span class="code">(STAT 4050)</span></a>
     <span class="lvl ug">Undergraduate</span>
     <span class="tags"><span class="tag">statistics</span><span class="tag">programming</span><span class="tag">R</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        Half-unit introduction to the R programming language and its ecosystem of packages for statistical analysis.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/stat/#:~:text=4050-,Statistical%20Computing%20with%20R" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="ug" data-tags="public-economics taxation welfare">
-    <a class="title" href="https://catalog.upenn.edu/courses/econ/">Public Finance <span class="code">(ECON 4410)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/econ/#:~:text=4410-,Public%20Finance">Public Finance <span class="code">(ECON 4410)</span></a>
     <span class="lvl ug">Undergraduate</span>
     <span class="tags"><span class="tag">public-economics</span><span class="tag">taxation</span><span class="tag">welfare</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        First, market and government failures, the case for and limits of public intervention, and cost-benefit
-        analysis of public projects; then the economics of taxation, including tax incidence and efficiency.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/econ/#:~:text=4410-,Public%20Finance" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <div class="course" data-level="ug" data-tags="macroeconomics inequality heterogeneity">
-    <a class="title" href="https://catalog.upenn.edu/courses/econ/">Macroeconomics of Inequality: Data and Implications <span class="code">(ECON 4225)</span></a>
+    <a class="title" href="https://catalog.upenn.edu/courses/econ/#:~:text=4225-,Macroeconomics%20of%20Inequality">Macroeconomics of Inequality: Data and Implications <span class="code">(ECON 4225)</span></a>
     <span class="lvl ug">Undergraduate</span>
     <span class="tags"><span class="tag">macroeconomics</span><span class="tag">inequality</span><span class="tag">heterogeneity</span></span>
-    <details><summary>Description</summary>
-      <span class="abstract">
-        Micro-data evidence on heterogeneity across households and firms and simple models of how it shapes aggregate
-        outcomes: the distributions of income, wealth, and consumption and their macroeconomic drivers; for firms, the
-        distribution of employment and output, misallocation, productivity, pricing, and market power.
-      </span>
-    </details>
+    <a class="desc" href="https://catalog.upenn.edu/courses/econ/#:~:text=4225-,Macroeconomics%20of%20Inequality" target="_blank" rel="noopener">Description in the Penn Course Catalog &#8599;</a>
   </div>
 
   <script>
